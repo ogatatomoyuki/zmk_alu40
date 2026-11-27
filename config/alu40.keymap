@@ -261,7 +261,7 @@
         //   BT接続先（2026-11-15 統一・**左から数えた番号**。ZMKの BT_SEL は0始まりなので注意）
         //     1番目=BT_SEL 0 → iPad mini
         //     2番目=BT_SEL 1 → iPad Pro
-        //     3番目=BT_SEL 2 → iPhone
+        //     3番目=BT_SEL 2 → MacBook Neo   ★2026-11-27 iPhone から差し替え（og指示・艦隊共通）
         //     4番目=BT_SEL 3 → Daylight DC-1
         //     5番目=BT_SEL 4 → Mac mini
         //   ★ペアリング実体は各キーボードが個別に保持する。番号を揃えるには
